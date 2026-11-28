@@ -19,7 +19,7 @@ set $launcher fuzzel
 #
 # Default wallpaper (more resolutions are available in /usr/share/backgrounds/sway/)
 # output * bg /usr/share/backgrounds/sway/Sway_Wallpaper_Blue_1920x1080.png fill
-output * bg "/home/kheal/Pictures/Backgrounds/Minty Rainbows.jpg" fill
+output * bg "/home/kheal/Pictures/arch.png" fill
 #
 # Example configuration:
 #
@@ -33,8 +33,11 @@ output * bg "/home/kheal/Pictures/Backgrounds/Minty Rainbows.jpg" fill
 # bindswitch --reload --locked lid:off output $laptop enable
 # exec_always keep_clamshell_on_sway_reload.sh
 
+# Display
+set $output eDP-1
+
 ### Display scaling
-output DP-3 scale 1.5
+output $output scale 1
 
 ### Appearance
 
